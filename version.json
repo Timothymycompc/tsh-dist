@@ -1,6 +1,6 @@
 {
-  "version": 11,
+  "version": 12,
   "name": "Tiffanie's GCU Helper",
   "url": "https://github.com/Timothymycompc/tsh-dist/raw/main/TiffsSchoolHelper.apk",
-  "notes": "v1.01 — permanent signing key (updates now install in place)"
+  "notes": "v1.02 — Backup & Restore your work"
 }
