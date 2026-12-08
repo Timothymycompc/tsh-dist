@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Tiff's School Helper — Download</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:radial-gradient(1200px 600px at 70% -10%,#16254a,#0b1830 60%);
+  color:#eef3fb;font-family:Archivo,system-ui,-apple-system,sans-serif;line-height:1.55;
+  display:flex;align-items:center;justify-content:center;padding:28px 18px}
+.card{max-width:440px;width:100%;text-align:center}
+img.ic{width:104px;height:104px;border-radius:24px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+h1{font-size:26px;margin:18px 0 4px}
+.sub{color:#aebbd4;font-size:14px;margin:0 0 6px}
+.ver{display:inline-block;font-size:12px;color:#d8b45f;border:1px solid rgba(216,180,95,.4);border-radius:20px;padding:2px 11px;margin:6px 0 20px}
+a.dl{display:block;background:linear-gradient(180deg,#d8b45f,#c08f2e);color:#1a1200;text-decoration:none;
+  font-weight:800;font-size:17px;border-radius:14px;padding:16px;margin:8px 0;box-shadow:0 8px 22px rgba(216,180,95,.25)}
+a.dl:active{transform:scale(.98)}
+.size{color:#8ea0c2;font-size:12px;margin-top:2px}
+.steps{text-align:left;background:rgba(26,45,87,.5);border:1px solid rgba(216,180,95,.22);border-radius:16px;
+  padding:14px 16px;margin-top:22px;font-size:13.5px;color:#d9e2f3}
+.steps b{color:#d8b45f}
+.steps ol{margin:8px 0 0;padding-left:20px}.steps li{margin:5px 0}
+.note{color:#8ea0c2;font-size:12px;margin-top:18px}
+.tools{color:#aebbd4;font-size:12.5px;margin-top:14px}
+</style>
+</head>
+<body>
+<div class="card">
+  <img class="ic" src="icon.png" alt="Tiff's School Helper">
+  <h1>Tiff's School Helper</h1>
+  <p class="sub">School tools that run right on the phone — offline.</p>
+  <span class="ver" id="ver">loading…</span>
+
+  <a class="dl" href="TiffsSchoolHelper.apk" download>⬇ Download the app (.apk)</a>
+  <div class="size">Android · ~4.4 MB · free</div>
+
+  <div class="tools">Syllabus Planner · Assignments · Class Files · APA Paper Builder (Word export) · Rubric Checker · Citation Guard · Citation Builder · Discussion Helper</div>
+
+  <div class="steps">
+    <b>How to install</b>
+    <ol>
+      <li>Tap <b>Download the app</b> above.</li>
+      <li>Open the downloaded file (check your notifications or Downloads).</li>
+      <li>If Android warns about <b>“unknown apps,”</b> tap the prompt → <b>Allow</b> → go back and install.</li>
+      <li>Open <b>Tiff's School Helper</b> from your home screen. Updates show up inside the app.</li>
+    </ol>
+  </div>
+  <p class="note">A personal app. Your work stays on your device.</p>
+</div>
+<script>
+fetch("version.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){
+  document.getElementById("ver").textContent = "Version "+j.version;
+}).catch(function(){ document.getElementById("ver").textContent="Latest version"; });
+</script>
+</body>
+</html>
