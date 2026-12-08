@@ -1,6 +1,6 @@
 {
-  "version": 15,
+  "version": 17,
   "name": "Tiffanie's GCU Helper",
   "url": "https://github.com/Timothymycompc/tsh-dist/raw/main/TiffsSchoolHelper.apk",
-  "notes": "v1.05 — Citation auto-fill (DOI/ISBN) + create Word docs into a class"
+  "notes": "v1.07 — Word files save to Files › Documents › GCU Helper; no more 'Section' lines in the paper"
 }

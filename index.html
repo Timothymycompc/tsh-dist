@@ -50,8 +50,9 @@ a.dl:active{transform:scale(.98)}
   <p class="note">A personal app. Your work stays on your device.</p>
 </div>
 <script>
+function displayVer(v){ v=+v; return Math.floor(v/10)+"."+String(v%10).padStart(2,"0"); }
 fetch("version.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(j){
-  document.getElementById("ver").textContent = "Version "+j.version;
+  document.getElementById("ver").textContent = "Version "+displayVer(j.version);
 }).catch(function(){ document.getElementById("ver").textContent="Latest version"; });
 </script>
 </body>
